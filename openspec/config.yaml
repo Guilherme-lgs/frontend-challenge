@@ -1,0 +1,11 @@
+# Configuração do OpenSpec (Semana 5). O glossário entra aqui para o agente usar os mesmos termos.
+schema: spec-driven
+language: pt-BR
+context: |
+  Projeto: Desafio Frontend — Marketplace de NFTs (enunciado em docs/CHALLENGE.md).
+  Glossário (GLOSSARIO.md):
+  - Contexto Carrinho (src/modules/cart/): Item, Disponibilidade, Cupom.
+  - Contexto Pagamento e pedidos (src/modules/checkout/): Cotação, Pedido, Recibo.
+  - "Preço" muda de sentido: no Carrinho é o valor atual da edição (muda com nft.updated);
+    em Pagamento e pedidos é o valor congelado na cotação aceita e no recibo.
+  Valores em ETH trafegam como string decimal. Quantidades são inteiras.
